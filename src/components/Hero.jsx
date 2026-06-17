@@ -10,9 +10,9 @@ function Hero() {
       {/* Top Left Profile */}
       <div className="absolute top-6 left-6 flex items-center gap-3">
 
-        <img src="/assets/profile.jpg" alt="profile" 
-          className="w-40 h-40 rounded-full object-cover border-2 border-cyan-400 shadow-lg"
-        />
+        <img src={`${import.meta.env.BASE_URL}assets/profile.jpg`} alt="profile"
+  className="w-40 h-40 rounded-full object-cover border-2 border-cyan-400 shadow-lg"
+/>
 
         <h1 className="text-2xl font-bold text-cyan-400">
           Spoorthi
